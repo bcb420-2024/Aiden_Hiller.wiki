@@ -5,7 +5,15 @@ You can reach me at: [aiden.hiller@mail.utoronto.ca](aiden.hiller@mail.utoronto.
 
 ## Table of Contents
 
+### Course Book
 [0.0] - Insights! \
 [1.0] - [Course Set up](https://github.com/bcb420-2024/Aiden_Hiller/wiki/%5B1.0%5D-Course-Set-up)
+[2.0] - [Prep Continued](https://github.com/bcb420-2024/Aiden_Hiller/wiki/%5B2.0%5D-Course-Prep-Continued-and-Lecture-1)
+[3.0] - [R & Docker Recap](https://github.com/bcb420-2024/Aiden_Hiller/wiki/%5B3.0%5D-R-&-Docker-Recap)
+[4.0] - [Bioinformatics Basics](https://github.com/bcb420-2024/Aiden_Hiller/wiki/%5B4.0%5D-Bioinformatics-Basics)
+
+### Assignments
+[19-1-24] - [Docker Homework Assignment]()
+
 
 

@@ -1,6 +1,6 @@
 # Docker Homework Assignment
 
-Time estimate: 1 hour
+Time estimate: 1 hour \
 Time taken: 30 mins
 
 ## Log

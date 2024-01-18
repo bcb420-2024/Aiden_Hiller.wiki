@@ -2,7 +2,7 @@
 Hi! I'm Aiden, a fourth year specializing in bioinformatics. I work in the [RNALab](https://www.rnalab.ca/), where I focus on characterizing novel viruses in public sequencing data. 
 
 You can reach me at: [aiden.hiller@mail.utoronto.ca](aiden.hiller@mail.utoronto.ca)
-
+https://github.com/bcb420-2024/Aiden_Hiller/wiki/_new
 ## Table of Contents
 
 ### Course Book
@@ -13,7 +13,7 @@ You can reach me at: [aiden.hiller@mail.utoronto.ca](aiden.hiller@mail.utoronto.
 [4.0] - [Bioinformatics Basics](https://github.com/bcb420-2024/Aiden_Hiller/wiki/%5B4.0%5D-Bioinformatics-Basics)
 
 ### Assignments
-[19-1-24] - [Docker Homework Assignment]()
+[19-1-24] - [Docker Homework Assignment](https://github.com/bcb420-2024/Aiden_Hiller/wiki/Docker-Homework-Assignment)
 
 
 

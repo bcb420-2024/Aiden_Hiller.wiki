@@ -6,5 +6,8 @@ I am broadly interested in viroids and hepatitis-D (the only known viroid-like e
 
 Instead, I landed on HepD, for which there are only a few studies available in GEO. I just decided to select the most recent one, which suggests on the basis of gene expression that HepD immune response is mediated by RIG-I, a nucleic acid sensor. Interestingly, RIG-I was previously only known to recognize the 5' ends of phosphate or m7G-capped mRNA. Here we're dealing with circularized RNA, so it's unclear how RIG-I recognition could be occurring.
 
-## 
+## Loading Data into R
+
+-Tried to load the data using GEOQuery, but it looks like the soft file is formatted incorrectly. Attempting to load the GSE file didn't load in any of the counts data, which also occurred for the individual GSM records. Downloading the data manually and saving it to the working directory, then loading in with GEOQuery that way didn't solve the problem either. 
+-Instead, I decided to write code for downloading the tar file directly from within R, then unzipping the raw counts datasets into their own directory. 
 

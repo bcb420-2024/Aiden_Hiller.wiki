@@ -1,0 +1,10 @@
+Dataset selected: [GSE249240](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249240)\
+ 	Hepatitis D infection induces IFN-β-mediated NK cell activation and TRAIL-dependent cytotoxicity
+
+## Selection Rationale
+I am broadly interested in viroids and hepatitis-D (the only known viroid-like element known to infect humans). More generally, I wanted to find a study that tested differential gene expression of exogenous circular RNAs (like HepD) against endogenous ones, known to originate from intronic sequences, to see if it provided any clues for understanding how the immune system is able to differentiate the two. Unfortunately, there was only one study with this setup that I could find, and it only had two replicates between the control and experimental conditions. 
+
+Instead, I landed on HepD, for which there are only a few studies available in GEO. I just decided to select the most recent one, which suggests on the basis of gene expression that HepD immune response is mediated by RIG-I, a nucleic acid sensor. Interestingly, RIG-I was previously only known to recognize the 5' ends of phosphate or m7G-capped mRNA. Here we're dealing with circularized RNA, so it's unclear how RIG-I recognition could be occurring.
+
+## 
+

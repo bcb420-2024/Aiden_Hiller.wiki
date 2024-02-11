@@ -10,4 +10,11 @@ Instead, I landed on HepD, for which there are only a few studies available in G
 
 -Tried to load the data using GEOQuery, but it looks like the soft file is formatted incorrectly. Attempting to load the GSE file didn't load in any of the counts data, which also occurred for the individual GSM records. Downloading the data manually and saving it to the working directory, then loading in with GEOQuery that way didn't solve the problem either. 
 -Instead, I decided to write code for downloading the tar file directly from within R, then unzipping the raw counts datasets into their own directory. 
+-datasets were not stored as TSV files, instead in the format outputted by featureCounts program. Each replicate has multiple .sX files, which appear to be tab-separated read mappings to ensembl features. 
+-wrote a function (processFeatureCounts()) to extract the count matrix from the split files for each replicate
+
+## Mapping to HUGO symbols
+-Did some research on how to map ensembl feature IDs to HUGO symbols, came across this thread: https://support.bioconductor.org/p/87454/
+-Following their advice, using AnnotationDBI and the EnsDb.Hsapiens.v75 mapping as the authors mapped reads to GRCh37 
+
 

@@ -16,5 +16,8 @@ Instead, I landed on HepD, for which there are only a few studies available in G
 ## Mapping to HUGO symbols
 - Did some research on how to map ensembl feature IDs to HUGO symbols, came across this thread: https://support.bioconductor.org/p/87454/ 
 - Following their advice, using AnnotationDBI and the EnsDb.Hsapiens.v75 mapping as the authors mapped reads to GRCh37 
+- featureAnnotation output had version numbers, which were not present in EnsDB so Ensembl IDs weren't recognized initially, remove version numbers
+- 47 IDs did not map to gene symbols. Upon inspection, it seems these are deprecated IDs, as they begin with `ENSGR` https://www.gencodegenes.org/pages/faq.html
+- However, none of these IDs had any reads mapping to them, so I just decided to remove them entirely. 
 
 

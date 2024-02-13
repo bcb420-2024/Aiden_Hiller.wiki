@@ -37,5 +37,9 @@ Instead, I landed on HepD, for which there are only a few studies available in G
 - I constructed a volcano plot for differentially expressed genes, and quickly compared with the original author's plot. Many of the same genes appear upregulated, but there are some key differences which will warrant further exploration in the next assignment.
 - Constructing a PCA post-normalization revealed the normalization had little effect on the samples clustered together prior to normalization.
 - I believe this suggests there is some variability present here that is not due to the condition being tested. If there are particularly strong batch effects, I don't think any form of batch correction will be able to fix the data. My hypothesis at the moment is since this is a co-culture experiment, some of the replicates might have HepG2 cells in addition to the NK cells which are biasing the results. Although, the authors claim they filtered for exclusively the NK cells. 
-- There are probably gene markers for hepatocytes not present in NK cells which I could use to test this. In the next assignment, I will explore this further by looking at differences in gene expression patterns between the group clustered together and the rest of the samples. 
+- There are probably gene markers for hepatocytes not present in NK cells which I could use to test this. In the next assignment, I will explore this further by looking at differences in gene expression patterns between the group clustered together and the rest of the samples.
+
+## Update Re: NCBI-generated RNA-seq count data beta version
+- Attempted to download NCBI-computed gene expression counts for my dataset, but it appears they aren't available.
+- I'm guessing it may have failed due to the unusual formatting of the author's uploaded data.  
 

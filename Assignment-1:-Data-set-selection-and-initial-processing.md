@@ -17,7 +17,25 @@ Instead, I landed on HepD, for which there are only a few studies available in G
 - Did some research on how to map ensembl feature IDs to HUGO symbols, came across this thread: https://support.bioconductor.org/p/87454/ 
 - Following their advice, using AnnotationDBI and the EnsDb.Hsapiens.v75 mapping as the authors mapped reads to GRCh37 
 - featureAnnotation output had version numbers, which were not present in EnsDB so Ensembl IDs weren't recognized initially, remove version numbers
-- 47 IDs did not map to gene symbols. Upon inspection, it seems these are deprecated IDs, as they begin with `ENSGR` https://www.gencodegenes.org/pages/faq.html
+- 40 IDs did not map to gene symbols. Upon inspection, it seems these are deprecated IDs, as they begin with `ENSGR` https://www.gencodegenes.org/pages/faq.html
 - However, none of these IDs had any reads mapping to them, so I just decided to remove them entirely. 
+- Some of the gene symbols were not mapped to unique Ensembl IDs. For this analysis, I decided to retain the non-unique ones by giving them unique identifiers. I did this on the assumption that it could be the case different splice isoforms of the same gene were diferentially regulated across conditions, and if this turned out to be the case I could retrieve the initial ensembl ID and work out the isoform. 
 
+## Exploratory analysis
+- In order to investigate batch effects, I decided to perform a PCA to see how much variability was due to treatment versus technical artifacts. 
+- The PCA revealed 6 of the samples, which were across different groups, were clustered similarly, while the others were quite different.
+- I wondered if this might be due to differences in library size, or different sequencing times.
+- I consulted the original paper and in their methods section they don't state any concerns over batch effects or whether the samples were sequenced at different times.
+- I attempted to use limma's removeBatchEffect() function, but it didn't seem to change the result much.
+
+- I encountered 3 genes that were outliers for high read counts (MALAT1, ACTB, and RN7SK). I wasn't surprised to see Actin and MALAT1 here, but I'm not sure if RN7SK is a common outlier. An intial google search didn't have many results, but this warrants further research.
+- The authors made no mention of removing outliers for their analysis
+
+## Normalization
+- To test whether the outliers would have a pronounced effect on the data, I normalized both in their presence and absence.
+- The outlier genes were not differentially expressed across conditions, and did not seem to bias the normalization.
+- I constructed a volcano plot for differentially expressed genes, and quickly compared with the original author's plot. Many of the same genes appear upregulated, but there are some key differences which will warrant further exploration in the next assignment.
+- Constructing a PCA post-normalization revealed the normalization had little effect on the samples clustered together prior to normalization.
+- I believe this suggests there is some variability present here that is not due to the condition being tested. If there are particularly strong batch effects, I don't think any form of batch correction will be able to fix the data. My hypothesis at the moment is since this is a co-culture experiment, some of the replicates might have HepG2 cells in addition to the NK cells which are biasing the results. Although, the authors claim they filtered for exclusively the NK cells. 
+- There are probably gene markers for hepatocytes not present in NK cells which I could use to test this. In the next assignment, I will explore this further by looking at differences in gene expression patterns between the group clustered together and the rest of the samples. 
 

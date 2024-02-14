@@ -13,7 +13,8 @@ https://github.com/bcb420-2024/Aiden_Hiller/wiki/_new
 [4.0] - [Bioinformatics Basics](https://github.com/bcb420-2024/Aiden_Hiller/wiki/%5B4.0%5D-Bioinformatics-Basics)
 
 ### Assignments
-[19-1-24] - [Docker Homework Assignment](https://github.com/bcb420-2024/Aiden_Hiller/wiki/Docker-Homework-Assignment)
+[19-1-24] - [Docker Homework Assignment](https://github.com/bcb420-2024/Aiden_Hiller/wiki/Docker-Homework-Assignment) \
+[13-2-24] - [Assignment 1](https://github.com/bcb420-2024/Aiden_Hiller/wiki/Assignment-1:-Data-set-selection-and-initial-processing)
 
 
 

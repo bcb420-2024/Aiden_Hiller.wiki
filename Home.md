@@ -15,6 +15,7 @@ https://github.com/bcb420-2024/Aiden_Hiller/wiki/_new
 ### Assignments
 [19-1-24] - [Docker Homework Assignment](https://github.com/bcb420-2024/Aiden_Hiller/wiki/Docker-Homework-Assignment) \
 [13-2-24] - [Assignment 1](https://github.com/bcb420-2024/Aiden_Hiller/wiki/Assignment-1:-Data-set-selection-and-initial-processing)
+[27-2-24] - [Functional Annotation Dataset Homework]
 
 
 

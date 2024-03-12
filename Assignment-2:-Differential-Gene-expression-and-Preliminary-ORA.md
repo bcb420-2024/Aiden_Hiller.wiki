@@ -16,10 +16,11 @@
  - I decided to use g:profiler for performing ORA since I'm already familiar with how to use it. 
  - The authors of the original paper tested their results against KEGG pathways, so I'll see if I can replicate that. I'm also going to look at reactome since it seems like they have fairly robust immune response pathways. 
  - Running both the 'batch' groupings and experimental groupings using g:profiler, and plotting how results change if the up and downregulated genes are included together vs. separately. 
- -
+ - NK cells in the 'batch' condition are upregulated for genes involved in cellular proliferation. Could be the case that the other replicates had NK cells that didn't actually respond to the virus. 
 
 ## Miscellaneous Notes
  - C1ORF173 or ERICH3 is the most significant gene for the experimental grouping differential expression, but it has no known function in lymphocytes, although it is expressed there according to GTEx. Unclear if the authors found this as well, they only highlighted a few known genes. The only data they provide are the raw counts, nothing else in supplementary.
+ - Would be worth it to test whether the results change much if I only include the replicates that I think responded to virus. 
 
 
 

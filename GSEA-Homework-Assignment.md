@@ -36,5 +36,22 @@ Exclusion of small genesets (<15 genes): Likewise, if gene sets are too small, t
 Using permutations provides us with a way to estimate a false discovery rate. Re-running the analysis will give us similar, but not exactly the same, results by shuffling the phenotype labels. This ensures we don't select any genes that appear significant in only one, or a few, runs. 
 
 2. \
-a) What is the top gene set returned for the Mesenchymal sub type?
+a) What is the top gene set returned for the Mesenchymal sub type? \
+Given that mesenchymal genes have positive scores the top gene set is: `HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION` 
+![image](https://github.com/bcb420-2024/Aiden_Hiller/assets/101067335/910a294b-8d25-4480-a032-a38e73aa6904)
+ - pval = 0
+ - FDR q-val = 0
+ - ES = 0.8635254
+ - NES = 2.5444539 \
+The leading edge has 82 genes. The top gene is *FBN1*: a structural component for microfibrils acting as structural support for connective tissue.
+
+b) What is the top gene set returned for the immunoreactive sub type? \
+`HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE`
+![image](https://github.com/bcb420-2024/Aiden_Hiller/assets/101067335/a9a54d86-6588-42ec-9b35-f630120bccba)
+ - pval = 0
+ - FDR = 0
+ - ES = -0.85694104
+ - NES = -2.8643172 \
+The leading edge has 57 genes. The top gene is *GBP4*, which is an interferon-induced GTPase. 
+
 

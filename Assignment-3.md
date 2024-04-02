@@ -16,4 +16,10 @@
  - Created network with q-value < 0.001 and edge cutoff < 0.375
  - manually annotated the network, then also used autoannotate 
  - added figure legend in illustrator
- - 
+ 
+## Looking at the 'dark matter'
+ - wrote a function to extract the significant genes that were not present in any of the significant pathways
+ - reused my previous heatmap function to plot the z-scores for the expression of those genes in each of the samples 
+ - Notably, a very large proportion of the significant genes (~2/3) did not appear in any of the significant pathways, nor did ~1/3 of the genes 
+   appear in any of the pathways tested.
+ - I'm really surprised by how much unknown biology there is here, some of the most significant genes have little to no annotated function 

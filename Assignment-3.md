@@ -12,4 +12,8 @@
 
 ## Creating the Enrichment Map 
  - Looked into RCy3 and installing cytoscape and EnrichmentMap within the container, but needed to install a new JVM for cytoscape and decided it wasn't worth the hassle since I can't edit the docker file. 
+ - Installed EnrichmentMap and AutoAnnotate to cytoscape
+ - Created network with q-value < 0.001 and edge cutoff < 0.375
+ - manually annotated the network, then also used autoannotate 
+ - added figure legend in illustrator
  - 
